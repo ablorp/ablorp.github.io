@@ -5,7 +5,7 @@ description: why do vertebrates have decussated cortocospinal tracts?
 img: assets/img/decussation.jpg
 redirect: https://adamcheong.com/assets/pdf/A%20Twist%20on%20Decussation%E2%80%94JSHS%202025-Poster.pdf
 importance: 3
-category: stem fairs (2023–2027)
+category: stem fairs (2024–2027)
 ---
 
 <div class="row">

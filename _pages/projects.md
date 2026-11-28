@@ -2,7 +2,7 @@
 layout: page
 title: projects
 permalink: /projects/
-description: "My Builder Profile: (1) increasingly ambitious biomechanical engineering projects since 8th grade; (2) founding intern of a robotics startup with $100+ million raised over three rounds; and (3) ongoing quest to solve a 15-year-old computational neuroscience puzzle on OpenWorm 🪱 🔍 👀"
+description: "My Builder Profile: (1) increasingly ambitious biomechanical engineering projects since 8th grade; (2) founding intern of a robotics startup with $100+ million raised over three rounds; and (3) ongoing quest to solve a 15-year-old computational neuroscience puzzle on OpenWorm 🪱 🔍 👀 alongside a newly added Sunday SideQuest to assemble an LLM robotic stack 🤖 "
 nav: true
 nav_order: 2
 display_categories: [side quests (2023–present), stem fairs (2023–2025), starting line]

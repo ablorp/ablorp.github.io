@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-projects",
           title: "projects",
-          description: "My Builder Profile: (1) increasingly ambitious biomechanical engineering projects since 8th grade; (2) founding intern of a robotics startup with $100+ million raised over three rounds; and (3) ongoing quest to solve a 15-year-old computational neuroscience puzzle on OpenWorm 🪱 🔍 👀 alongside a newly added Sunday SideQuest to construct an 🤖 LLM for robot 🦾",
+          description: "My Builder Profile: (1) increasingly ambitious biomechanical engineering projects since 8th grade; (2) founding intern of a robotics startup with $100+ million raised over three rounds; (3) ongoing quest to solve a 15-year-old computational neuroscience puzzle on OpenWorm 🪱 🔍 👀 and recently started Sunday SideQuest to construct an 🤖 LLM for robot 🦾",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";

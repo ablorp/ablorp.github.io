@@ -92,11 +92,6 @@ ninja.data = [{
           description: "Lookie here... already in motion",
           section: "Projects",handler: () => {
               window.location.href = "/projects/ongoing/";
-            },},{id: "projects-llm-for-robot",
-          title: '🤖 llm for robot 🦾',
-          description: "can local LLM agent do robotics?",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/sidequest/";
             },},{
       id: 'light-theme',
       title: 'Change theme to light',

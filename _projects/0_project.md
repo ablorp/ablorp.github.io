@@ -2,7 +2,7 @@
 layout: page
 title: 🤖 llm for robot
 description: can local LLM agent handle robotic tasks?
-img: assets/img/publication_preview/llm_for_robot.jpg
+img: assets/img/llm/llm_for_robot.jpg
 importance: 1
 category: side quests (2023–present)
 ---

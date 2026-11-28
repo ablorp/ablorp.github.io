@@ -39,7 +39,7 @@ ninja.data = [{
           },
         },{id: "projects-llm-for-robot",
           title: '🤖 llm for robot',
-          description: "can local LLM agent handle robotic tasks?",
+          description: "can local LLM agent do robotics?",
           section: "Projects",handler: () => {
               window.location.href = "/projects/0_project/";
             },},{id: "projects-watney",
@@ -94,7 +94,7 @@ ninja.data = [{
               window.location.href = "/projects/ongoing/";
             },},{id: "projects-llm-for-robot",
           title: '🤖 llm for robot 🦾',
-          description: "can local LLM agent handle robotic tasks?",
+          description: "can local LLM agent do robotics?",
           section: "Projects",handler: () => {
               window.location.href = "/projects/sidequest/";
             },},{

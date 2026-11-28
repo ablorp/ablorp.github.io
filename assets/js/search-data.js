@@ -69,7 +69,7 @@ ninja.data = [{
               window.location.href = "/projects/5_project/";
             },},{id: "projects-cliffhanger-v2",
           title: '🥇 cliffhanger v2',
-          description: "dynamically stable mechanical mountain climbing aid by design",
+          description: "dynamically stable mechanical mountain climbing aid by design v2",
           section: "Projects",handler: () => {
               window.location.href = "/projects/6_project/";
             },},{id: "projects-️-cliffhanger",

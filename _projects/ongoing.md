@@ -2,7 +2,7 @@
 layout: page
 title: 🪱 training 🔍 👀
 description: Lookie here... already in motion
-img: assets/img/publication_preview/worm_crawling.gif
+img: assets/img/ow/worm_crawling.gif
 importance: 0
 category: work-in-progress
 ---

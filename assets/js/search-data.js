@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-projects",
           title: "projects",
-          description: "My Builder Profile: (1) increasingly ambitious biomechanical engineering projects since 8th grade; (2) founding intern of a robotics startup with $100+ million raised over three rounds; and (3) ongoing quest to solve a 15-year-old computational neuroscience puzzle on OpenWorm 🪱 🔍 👀 alongside a newly added Sunday SideQuest to assemble an LLM robotic stack 🤖",
+          description: "My Builder Profile: (1) increasingly ambitious biomechanical engineering projects since 8th grade; (2) founding intern of a robotics startup with $100+ million raised over three rounds; and (3) ongoing quest to solve a 15-year-old computational neuroscience puzzle on OpenWorm 🪱 🔍 👀 alongside a newly added Sunday SideQuest to construct an LLM robotic stack 🤖",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
@@ -37,19 +37,24 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/gallery/";
           },
-        },{id: "projects-openworm",
-          title: '🪱 openworm',
-          description: "Inducing thermotactic behavior in a digitally simulated C. elegans equipped with thermosensory transducers for an artificially designed aquarium with pre-programmed temperature gradients is a work-in-progress (2026–2027).",
+        },{id: "projects-llm-for-robot",
+          title: '🤖 llm for robot',
+          description: "can local LLM agent handle robotic tasks?",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/1_project/";
+              window.location.href = "/projects/0_project/";
             },},{id: "projects-watney",
           title: '🦾 watney',
           description: "founding intern of robotics startup",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2_project/";
+              window.location.href = "/projects/1_project/";
             },},{id: "projects-hydroponics",
           title: '🍓 hydroponics',
           description: "setting up a vertical farm in Berkeley (circa 2023), and kickstarted a new robotics journey with my brother",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/2_project/";
+            },},{id: "projects-openworm",
+          title: '🪱 openworm',
+          description: "Inducing thermotactic behavior in a digitally simulated C. elegans equipped with thermosensory transducers for an artificially designed aquarium with pre-programmed temperature gradients is a work-in-progress (2026–2027).",
           section: "Projects",handler: () => {
               window.location.href = "/projects/3_project/";
             },},{id: "projects-monte-carlo",
@@ -88,7 +93,7 @@ ninja.data = [{
           section: "Projects",handler: () => {
               window.location.href = "/projects/ongoing/";
             },},{id: "projects-llm-for-robot",
-          title: '🤖 llm for robot',
+          title: '🤖 llm for robot 🦾',
           description: "can local LLM agent handle robotic tasks?",
           section: "Projects",handler: () => {
               window.location.href = "/projects/sidequest/";

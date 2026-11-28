@@ -41,7 +41,7 @@ ninja.data = [{
           title: '🤖 llm for robot',
           description: "can local LLM agent do robotics?",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/0_sidequest/";
+              window.location.href = "/projects/0_project/";
             },},{id: "projects-watney",
           title: '🦾 watney',
           description: "founding intern of robotics startup",

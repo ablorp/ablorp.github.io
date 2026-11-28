@@ -5,7 +5,7 @@ description: dynamically stable mechanical mountain climbing aid by design
 img: assets/img/cliffhanger_asimo.gif
 redirect: https://youtu.be/0NGo5p9WzkI
 importance: 2
-category: just for fun
+category: just for fun (2022–2023)
 ---
 
 <div class="row">

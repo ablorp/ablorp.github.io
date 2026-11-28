@@ -5,7 +5,7 @@ description: dynamically stable mechanical mountain climbing aid by design v2
 img: assets/img/climbing_asimo.jpg
 redirect: https://adamcheong.com/assets/pdf/The%20Adam%20Cliffhanger%20Project%E2%80%94GGSF%202023.pdf
 importance: 1
-category: just for fun
+category: just for fun (2022–2023)
 ---
 
 <div class="row">

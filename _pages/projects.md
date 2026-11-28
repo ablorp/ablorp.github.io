@@ -5,7 +5,7 @@ permalink: /projects/
 description: "My Builder Profile: (1) increasingly ambitious biomechanical engineering projects since 8th grade; (2) founding intern of a robotics startup with $100+ million raised over three rounds; and (3) ongoing quest to solve a 15-year-old computational neuroscience puzzle on OpenWorm 🪱 🔍 👀 alongside a newly added Sunday SideQuest to construct an LLM robotic stack 🤖 "
 nav: true
 nav_order: 2
-display_categories: [side quests (2023–present), stem fairs (2024–2027), just for fun]
+display_categories: [side quests (2023–present), stem fairs (2024–2027), just for fun (2022–2023)]
 horizontal: false
 ---
 

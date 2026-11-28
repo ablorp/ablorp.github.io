@@ -1,7 +1,7 @@
 ---
 layout: page
 title: 🥇 cliffhanger v2
-description: dynamically stable mechanical mountain climbing aid by design
+description: dynamically stable mechanical mountain climbing aid by design v2
 img: assets/img/climbing_asimo.jpg
 redirect: https://adamcheong.com/assets/pdf/The%20Adam%20Cliffhanger%20Project%E2%80%94GGSF%202023.pdf
 importance: 1

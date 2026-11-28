@@ -1,72 +1,91 @@
 ---
 layout: page
-title: 🍓 hydroponics
-description: setting up a vertical farm in Berkeley (circa 2023), and kickstarted a new robotics journey with my brother
-img: assets/img/teleoperation_a.jpg
-importance: 2
-category: side quests (2023–present)
+title: 🪱 openworm
+description: Inducing thermotactic behavior in a digitally simulated C. elegans equipped with thermosensory transducers for an artificially designed aquarium with pre-programmed temperature gradients is a work-in-progress (2026–2027).
+img: assets/img/publication_preview/worm_crawling.gif
+importance: 1
+category: stem fairs (2023–2027)
 ---
 
-My brother and I are passionate about strawberry hydroponics and robotics. We had this idea to grow strawberries year-round in 40-feet shipping containers. So, together we set up a vertical farm in Berkeley (inside a 3rd-floor office next to Moe's Books) the summer of 2023 after I graduated middle school. Throughout 9th grade, I crossed the Bay Bridge after school a few times a week to work on Watney.
+---
 
-We named our one-arm strawberry farmer _Watney_, from a movie called _The Martian_, because we dreamed of growing strawberries on Mars someday. I stayed up late soldering every new batch of controllers early into the next day, and sleeping overnight on the office couch. Too many times, design updates made my previous day's work obsolete. I had to disassemble them all to salvage the expensive servos for the next iteration. I constructed the arms of the robots, and assembled the remote controllers for teleoperation, so that we can train the robot arms using machine learning.
+**A Computational Neuroscience and Biomechanical Simulations Project** (Aug 2026 to May 2027)
 
-<div class="row">
-    <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/soldering_b.jpg" title="Soldering" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/teleoperation.gif" title="Teleoperation" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    Soldering a new batch of controllers after school so my brother could teach Watney strawberry farming the next day (circa Nov–Dec 2023).
-</div>
+🎯 Target completion date: Feb 28, 2027 ([GGSF](https://ggstemfair.org/") drop-off date).
 
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/assembly.jpg" title="Assembly" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm-3 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/planting.jpg" title="Planting" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm-3 mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/automation.jpg" title="Automation" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    Setting up a strawberry hydroponics vertical farm in Berkeley (circa Aug–Oct 2023).
-</div>
+😊 [Sibernetic](https://github.com/openworm/sibernetic) and and [c302](https://github.com/openworm/c302) now runs on Apple M5 chips, replacing [Rosetta emulation of AMD64](https://ddev.com/blog/amd64-with-rosetta-on-macos/).
+
+😢 No GPU support for [PoCL](https://portablecl.org/) (beyond OpenCL v1.2) [from Apple](https://support.apple.com/en-us/101525), so kernel code runs only on CPU.
+
+🪱 movement: 5 secs of crawling <=> 14167 secs (~4hrs) of simulation on MacBook Pro (M5 Max + 128 GB).
+
+🪱 crawling vs simulation: 3000x difference in time scale.
+
+🪱 movement realizable on: 1 MacBook Pro (M5 Max + 96 GB) + 1 MacMini (M5 Pro + 64 GB)?
+
+⏳ What are the odds of completing this project by Feb 28, 2027 target completion date?
+
+---
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/carting.jpg" title="Hand Cart" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/uhaul.jpg" title="U-Haul" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/lifting.jpg" title="Lifting" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/ow/1.jpg" title="slide 1" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
-<div class="caption">
-    Heavy lifting all the way: from our garage at home to new offices in Berkeley (circa July 2023).
+<div class="row">
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/ow/2.jpg" title="slide 2" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<div class="row">
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/ow/3.jpg" title="slide 3" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<div class="row">
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/ow/4.jpg" title="slide 4" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<div class="row">
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/ow/5.jpg" title="slide 5" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<div class="row">
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/ow/6.jpg" title="slide 6" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<div class="row">
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/ow/7.jpg" title="slide 7" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<div class="row">
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/ow/8.jpg" title="slide 8" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<div class="row">
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/ow/9.jpg" title="slide 9" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<div class="row">
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/ow/10.jpg" title="slide 10" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<div class="row">
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/ow/11.jpg" title="slide 11" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<div class="row">
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/ow/12.jpg" title="slide 12" class="img-fluid rounded z-depth-1" %}
+    </div>
 </div>
 
-<div class="row justify-content-sm-center">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/adam_mom.jpg" title="Mom and me" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/sean_mark.jpg" title="My two older brothers" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/sean_adam.jpg" title="My eldest brother and me" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid path="assets/img/sean_robot44.jpg" title="My eldest brother and Bot44" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    "You can't connect the dots looking forward; you can only connect them looking backwards. So you have to trust that the dots will somehow connect in your future." — Steve Jobs (2005 Stanford commencement address).
-</div>
+---

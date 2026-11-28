@@ -3,8 +3,8 @@ layout: page
 title: 🪱 training 🔍 👀
 description: Lookie here... already in motion
 img: assets/img/publication_preview/worm_crawling.gif
-importance: 1
-category: ongoing
+importance: 0
+category: work-in-progress
 ---
 
 Inducing thermotactic behavior in a digitally simulated _C. elegans_, equipped with thermosensory transducers for an artificially designed aquarium with pre-programmed temperature gradients, is my _second_ most ambitious project (that first one had failed). It is built on top of [OpenWorm](https://openworm.org/), a computational model of a microscopic roundworm called _Caenorhabditis elegans_ which has less than 1,000 cells and only 302 neurons. Available since 2011, I became curious why in the past 15 years no one has produced a digital _C. elegans_ that crawls towards food the way a real animal does? Thermotaxis may be a better starting point, I thought.

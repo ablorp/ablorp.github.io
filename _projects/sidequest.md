@@ -1,10 +1,10 @@
 ---
 layout: page
-title: 🤖 llm for robot
+title: 🤖 llm for robot 🦾
 description: can local LLM agent handle robotic tasks?
 img: assets/img/publication_preview/llm_for_robot.jpg
-importance: 1
-category: ongoing
+importance: 0
+category: work-in-progress
 ---
 
 I plan to evaluate the use of a local LLM agent for robotic tasks by constructing an **LLM robotic stack** that runs a dual-arm deployed system, where the robotic arms connect through an API, and the local agent runs against them continuously to decompose goals into subtasks that feed into action models that ultimately control the robot arms.
@@ -60,7 +60,7 @@ However, large language models (LLMs) are already capable of tool use, reasoning
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/llm/llm_robot.jpg" title="Demo of Local LLM Agent for Robotic Tasks" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/llm/am_vs_llm.jpg" title="Demo of Local LLM Agent for Robotic Tasks" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 

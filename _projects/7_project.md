@@ -4,8 +4,8 @@ title: 🧗‍♂️ cliffhanger
 description: dynamically stable mechanical mountain climbing aid by design
 img: assets/img/cliffhanger_asimo.gif
 redirect: https://youtu.be/0NGo5p9WzkI
-importance: 1
-category: starting line
+importance: 2
+category: just for fun
 ---
 
 <div class="row">

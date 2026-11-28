@@ -5,7 +5,7 @@ description: homemade rocket fuel with kitchen chemistry (i.e., kno3 + sugar etc
 img: assets/img/kno3_a.jpg
 redirect: https://youtu.be/cRJPzYoi1Yw?t=5
 importance: 3
-category: starting line
+category: just for fun
 ---
 
 <div class="row">

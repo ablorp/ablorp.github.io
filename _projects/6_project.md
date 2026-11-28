@@ -4,8 +4,8 @@ title: 🥇 cliffhanger v2
 description: dynamically stable mechanical mountain climbing aid by design
 img: assets/img/climbing_asimo.jpg
 redirect: https://adamcheong.com/assets/pdf/The%20Adam%20Cliffhanger%20Project%E2%80%94GGSF%202023.pdf
-importance: 2
-category: stem fairs (2023–2025)
+importance: 1
+category: just for fun
 ---
 
 <div class="row">

@@ -54,7 +54,7 @@ ninja.data = [{
               window.location.href = "/projects/2_project/";
             },},{id: "projects-openworm",
           title: '🪱 openworm',
-          description: "Inducing thermotactic behavior in a digitally simulated C. elegans equipped with thermosensory transducers for an artificially designed aquarium with pre-programmed temperature gradients is a work-in-progress (2026–2027).",
+          description: "Inducing thermotactic behavior in a digitally simulated C. elegans equipped with thermosensory transducers for an artificially designed aquarium with pre-programmed temperature gradients.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/3_project/";
             },},{id: "projects-monte-carlo",

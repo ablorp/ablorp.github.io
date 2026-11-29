@@ -19,14 +19,14 @@ By using a local LLM agent to control a pair of robot arms equipped with gripper
     </div>
 </div>
 <div class="caption">
-    SQS W26 Demo Day: 👨🏻‍💻 send instructions from Tokyo back to 🤖 LLM agent in California for operating robot arms 🦾
+    SQS W26 Demo Day: 👨🏻‍💻 send instructions from Tokyo back to 🤖 LLM agent in California to operate robot arms 🦾
 </div>
 
 ---
 
 **Four-Sunday Project Schedule (Nov 29 2026 to Dec 20 2026):**
 
-(2026 Dec 20) ✈️ SQS W26 Demo Day: 👨🏻‍💻 send instructions from Tokyo to 🤖 LLM agent in California for operating robot arms 🦾
+(2026 Dec 20) ✈️ SQS W26 Demo Day: 👨🏻‍💻 send instructions from Tokyo to 🤖 LLM agent in California to operate robot arms 🦾
 
 (2026 Dec 13) ⌛️ 3rd Sunday: 🤖 LLM agent running on Mac Mini + connectivity to 🦾 OpenArm 2.0.
 

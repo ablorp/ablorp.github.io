@@ -24,7 +24,7 @@ By using a local LLM agent to control a pair of robot arms equipped with gripper
 
 ---
 
-**Four-Sunday Project Schedule (Nov 29 2026 to Dec 20 2026):**
+**Four-Sunday Project Schedule (Nov 26 2026 to Dec 20 2026):**
 
 (2026 Dec 20) ✈️ Demo Day: 👨🏻‍💻 send instructions from Tokyo to 🤖 LLM agent in California to operate robot arms 🦾
 

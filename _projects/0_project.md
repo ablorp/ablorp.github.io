@@ -18,12 +18,15 @@ By using a local LLM agent to control a pair of robot arms equipped with gripper
         {% include figure.liquid loading="eager" path="assets/img/llm/teleop.jpg" title="Local LLM for Robot" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
+<div class="caption">
+    SQS W26 Demo Day: 👨🏻‍💻 send instructions from Tokyo back to 🤖 LLM agent in California for operating robot arms 🦾
+</div>
 
 ---
 
-**Project Schedule (Nov 26 2026 to Dec 20 2026):**
+**Four-Sunday Project Schedule (Nov 29 2026 to Dec 20 2026):**
 
-(2026 Dec 20) ✈️ SQS W26 Demo Day: 👨🏻‍💻 send instructions from Tokyo to 🤖 LLM agent for robot arms 🦾 in California
+(2026 Dec 20) ✈️ SQS W26 Demo Day: 👨🏻‍💻 send instructions from Tokyo to 🤖 LLM agent in California for operating robot arms 🦾
 
 (2026 Dec 13) ⌛️ 3rd Sunday: 🤖 LLM agent running on Mac Mini + connectivity to 🦾 OpenArm 2.0.
 
@@ -44,6 +47,9 @@ By using a local LLM agent to control a pair of robot arms equipped with gripper
     <div class="col-sm-6 mt-3 mt-md-0">
         {% include figure.liquid loading="eager" path="assets/img/llm/hardware_1.jpg" title="Inside OpenArm 2.0 + KER" class="img-fluid rounded z-depth-1" %}
     </div>
+</div>
+<div class="caption">
+    Starting Point: OpenArm 2.0 + KER teleoperation rig + Mac Mini (all still in boxes as of Nov 28th) 📦
 </div>
 
 ---

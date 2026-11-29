@@ -93,6 +93,14 @@
       "url": "https://adamcheong.com/assets/pdf/OpenWorm Training.pdf"
     },
     {
+      "name": "Can Local LLM Agent Handle Robotic Tasks?",
+      "summary": "A four-Sunday sidequest to create a working demo of LLM robotic stack running locally on a Mac Mini for operating OpenArm 2.0 in a controlled setting, showing how code-as-policy could be a viable path to edge intelligence for robotics.",
+      "highlights": ["OpenArm", "LLM Agent", "Ollama"],
+      "startDate": "2026-11",
+      "endDate": "2026-12",
+      "url": "https://adamcheong.com/assets/pdf/SideQuest — Adam Cheong【W26】.pdf"
+    },
+    {
       "name": "The Cluck is Ticking: A Color-Changing Biosensor to Indicate Spoiled Meat",
       "summary": "A team project participated by students from 9 Bay Area high schools for the iGEM competition to engineer a biosensor that responds to rising levels of cadaverine, an organic compound from decomposing meat, by producing a blue chromoprotein.",
       "highlights": ["Biosensor", "Cadaverine", "Blue Chromoprotein"],
@@ -170,7 +178,7 @@
       "summary": "Recognizes exemplary college-level achievement, having attained a score of 5 on four AP exams taken."
     }
   ],
-  "contests": [
+  "competitions": [
     {
       "title": "Honorable Merit",
       "date": "2026-03",

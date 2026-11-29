@@ -29,7 +29,7 @@ By using a local LLM agent to control a pair of robot arms equipped with gripper
 
 (2026 Dec 6)  ⏳ 2nd Sunday: 🦾 OpenArm 2.0 + 💪 KER teleoperation connectivity.
 
-(2026 Nov 29) 🎬 1st Sunday: set up robotic testbed in the play room.
+(2026 Nov 29) 🎬 1st Sunday: set up robotics workbench in the play room.
 
 (2026 Nov 28) 📦 Day 2: introduce "LLM for robot" project.
 

@@ -94,7 +94,7 @@
     },
     {
       "name": "Can Local LLM Agent Handle Robotic Tasks?",
-      "summary": "A four-Sunday sidequest to create a working demo of LLM robotic stack running locally on a Mac Mini for operating OpenArm 2.0 in a controlled setting, showing how code-as-policy could be a viable path to edge intelligence for robotics.",
+      "summary": "A four-Sunday sidequest to create a working demo of LLM robotic stack running locally on a Mac Mini for operating OpenArm 2.0, showing how code-as-policy could be a viable path to edge intelligence for robotics.",
       "highlights": ["OpenArm", "LLM Agent", "Ollama"],
       "startDate": "2026-11",
       "endDate": "2026-12",

@@ -52,6 +52,8 @@ By using a local LLM agent to control a pair of robot arms equipped with gripper
     1st Sunday: unbox OpenArm 2.0 + KER teleoperation rig + Mac Mini, and set up robotics workbench.
 </div>
 
+---
+
 <div class="row">
     <div class="col-sm-6 mt-3 mt-md-0">
         {% include figure.liquid loading="eager" path="assets/img/llm/hardware_1.jpg" title="OpenArm 2.0 + KER in Boxes" class="img-fluid rounded z-depth-1" %}

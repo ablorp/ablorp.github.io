@@ -63,7 +63,7 @@ By using a local LLM agent to control a pair of robot arms equipped with gripper
     </div>
 </div>
 <div class="caption">
-    Starting Point: OpenArm 2.0 + KER teleoperation rig + Mac Mini (all sitting in boxes as of Nov 28th) 📦
+    Nov 28 Starting Point: OpenArm 2.0 + KER teleoperation rig + Mac Mini (all sitting in boxes 📦 )
 </div>
 
 ---

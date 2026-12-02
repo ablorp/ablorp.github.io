@@ -144,6 +144,11 @@ This research project is exciting for me because I can study how LLMs and roboti
 </div>
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/llm/dexterous_hands.jpg" title="dexterous hands" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<div class="row">
+    <div class="col-sm mt-3 mt-md-0">
         {% include figure.liquid loading="eager" path="assets/img/llm/9.jpg" title="slide 9" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>

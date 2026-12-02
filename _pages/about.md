@@ -40,7 +40,7 @@ Adam is skilled at bouldering; his twice weekly routine combines puzzle solving 
         {% include figure.liquid loading="eager" path="assets/img/a_twist.jpg" title="symposium" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/alpinist.jpg" title="alpine climbing" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/alpinist.jpg" title="mountaineering" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm mt-3 mt-md-0">
         {% include figure.liquid loading="eager" path="assets/img/scuba_a.jpg" title="scuba diving" class="img-fluid rounded z-depth-1" %}

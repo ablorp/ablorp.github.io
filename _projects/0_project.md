@@ -41,6 +41,16 @@ By using a local LLM agent to control a pair of robot arms equipped with gripper
 ---
 
 <div class="row">
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/llm/dimensions.png" title="OpenArm dimensions" class="img-fluid rounded z-depth-1" %}
+    </div>
+<div class="caption">
+    2nd Sunday: measuring physical dimensions of OpenArm 2.0 + KER teleoperation rig.
+</div>
+
+---
+
+<div class="row">
     <div class="col-sm-6 mt-3 mt-md-0">
         {% include figure.liquid loading="eager" path="assets/img/llm/hardware_unboxed.jpg" title="Unboxed Hardware on Display" class="img-fluid rounded z-depth-1" %}
     </div>

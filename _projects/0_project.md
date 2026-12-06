@@ -30,9 +30,9 @@ By using a local LLM agent to control a pair of robot arms equipped with gripper
 
 (2026 Dec 13) ⌛️ 3rd Sunday: 🤖 LLM agent running on Mac Mini + connectivity to 🦾 OpenArm 2.0.
 
-(2026 Dec 6)  ⏳ 2nd Sunday: 🦾 OpenArm 2.0 + 💪 KER teleoperation connectivity.
+(2026 Dec 6)  ⏳ 2nd Sunday: [calibrate](https://docs.openarm.dev/hardware/openarm-ker/calibration-workflow) KER for teleoperation.
 
-(2026 Nov 29) 🎬 1st Sunday: set up robotics workbench in the play room.
+(2026 Nov 29) 🎬 1st Sunday: unbox & set up robotics workbench in the play room.
 
 (2026 Nov 28) 📦 Day 2: introduce "LLM for robot" project.
 
@@ -40,15 +40,15 @@ By using a local LLM agent to control a pair of robot arms equipped with gripper
 
 ---
 
-**Setting Up Home Robotics Studio & Lab:**
+**Setting Up Home Robotics Workbench:**
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/llm/dimensions.jpg" title="OpenArm dimensions" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/llm/dimensions.jpg" title="physical dimensions" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
-    Reviewing physical dimensions of OpenArm 2.0 + KER teleoperation rig.
+    Review dimensions of OpenArm 2.0 + KER teleoperation rig for physical space requirements.
 </div>
 
 ---

@@ -48,7 +48,7 @@ By using a local LLM agent to control a pair of robot arms equipped with gripper
     </div>
 </div>
 <div class="caption">
-    2nd Sunday: reviewing physical dimensions of OpenArm 2.0 + KER teleoperation rig.
+    Reviewing physical dimensions of OpenArm 2.0 + KER teleoperation rig.
 </div>
 
 ---

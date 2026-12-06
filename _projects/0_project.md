@@ -48,7 +48,7 @@ By using a local LLM agent to control a pair of robot arms equipped with gripper
     </div>
 </div>
 <div class="caption">
-    Review specifications of 7DOF joints (J1–J7): OpenArm 2.0 and corresponding KER teleoperation rig.
+    How the 7DOF joints (J1–J7) match up between OpenArm 2.0 and KER teleoperation rig.
 </div>
 
 ---

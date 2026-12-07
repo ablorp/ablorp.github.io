@@ -43,6 +43,17 @@ By using a local LLM agent to control a pair of robot arms equipped with gripper
 **Setting Up Home Robotics Workbench:**
 
 <div class="row">
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/llm/dimensions.jpg" title="physical dimensions" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<div class="caption">
+    How the 7DOF joints (J1–J7) in OpenArm 2.0 is kinematically replicated in the teleoperation rig.
+</div>
+
+---
+
+<div class="row">
     <div class="col-sm-6 mt-3 mt-md-0">
         {% include figure.liquid loading="eager" path="assets/img/llm/workbench_green.jpg" title="green screen background" class="img-fluid rounded z-depth-1" %}
     </div>
@@ -52,17 +63,6 @@ By using a local LLM agent to control a pair of robot arms equipped with gripper
 </div>
 <div class="caption">
     2nd Sunday: finding a base for the robot and setting up home robotics studio with green screen background.
-</div>
-
----
-
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/llm/dimensions.jpg" title="physical dimensions" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    How the 7DOF joints (J1–J7) match up between OpenArm 2.0 and KER teleoperation rig.
 </div>
 
 ---

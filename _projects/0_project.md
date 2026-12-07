@@ -51,7 +51,7 @@ By using a local LLM agent to control a pair of robot arms equipped with gripper
     </div>
 </div>
 <div class="caption">
-    2nd Sunday: setting up robotics workbench/studio with green screen background.
+    2nd Sunday: finding a base for the robot and setting up home robotics studio with green screen background.
 </div>
 
 ---

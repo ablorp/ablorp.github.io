@@ -30,7 +30,7 @@ By using a local LLM agent to control a pair of robot arms equipped with gripper
 
 (2026 Dec 13) ⌛️ 3rd Sunday: 🤖 LLM agent running on Mac Mini + connectivity to 🦾 OpenArm 2.0.
 
-(2026 Dec 6)  ⏳ 2nd Sunday: [setup OpenArm 2.0](https://docs.openarm.dev/setup/openarm-setup/) + [setup KER](https://docs.openarm.dev/setup/ker-setup/) for teleoperation.
+(2026 Dec 6)  ⏳ 2nd Sunday: [setup OpenArm 2.0](https://docs.openarm.dev/setup/openarm-setup/) + [setup KER](https://docs.openarm.dev/setup/ker-setup/) for teleoperation (ongoing).
 
 (2026 Nov 29) 🎬 1st Sunday: unbox & set up robotics workbench in the play room.
 

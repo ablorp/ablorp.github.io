@@ -54,11 +54,26 @@ By using a local LLM agent to control a pair of robot arms equipped with gripper
 ---
 
 <div class="row">
+    <div class="col-sm-4 mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/llm/corner_ready.jpg" title="green screen background" class="img-fluid rounded z-depth-1" %}
+    </div>
+    <div class="col-sm-4 mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/llm/base_stable.jpg" title="foam board panels" class="img-fluid rounded z-depth-1" %}
+    </div>
+    <div class="col-sm-4 mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/llm/base_wobbly.jpg" title="foam board panels" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<div class="caption">
+    Home robotics workbench now ready for experimentation (after making sure the robot base is rigid and stable).
+</div>
+
+<div class="row">
     <div class="col-sm-6 mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/llm/workbench_green.jpg" title="green screen background" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/llm/corner_green.jpg" title="green screen background" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm-6 mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/llm/workbench_white.jpg" title="foam board panels" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/llm/corner_white.jpg" title="foam board panels" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">

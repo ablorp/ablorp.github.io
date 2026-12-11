@@ -65,7 +65,7 @@ By using a local LLM agent to control a pair of robot arms equipped with gripper
     </div>
 </div>
 <div class="caption">
-    Home robotics workbench now ready for experimentation (after making sure the robot base is rigid and stable).
+    Home robotics workbench with adjustable height is now ready for experimentation (after making sure the robot base is rigid and stable).
 </div>
 
 <div class="row">

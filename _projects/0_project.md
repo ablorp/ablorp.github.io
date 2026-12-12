@@ -40,7 +40,7 @@ By using a local LLM agent to control a pair of robot arms equipped with gripper
 
 ---
 
-**Setting Up Home Robotics Workbench:**
+**Setting Up Home Robotics workspace:**
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">

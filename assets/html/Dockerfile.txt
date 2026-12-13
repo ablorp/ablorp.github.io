@@ -3,7 +3,7 @@ FROM arm64v8/ubuntu:24.04
 LABEL maintainer="Adam Cheong (adam@cheong.net)"
 
 ################################################################################
-########     [1] Set up directories for openwork user: ow
+########     [1] Set up directories for openworm user: ow
 
 ARG USR=ow
 ENV USER=$USR

@@ -26,9 +26,9 @@ By using a local LLM agent to control a pair of robot arms equipped with gripper
 
 **Four-Sunday Project Schedule (Nov 26 2026 to Dec 20 2026):**
 
-(2026 Dec 20) ✈️ Demo Day: 👨🏻‍💻 send instructions from Tokyo to 🤖 LLM agent in California to operate robot arms 🦾
+(2026 Dec 20) ✈️ Demo Day: 👨🏻‍💻 send instructions from Tokyo to 🤖 LLM agent running on Mac Mini in California to operate robot arms 🦾
 
-(2026 Dec 13) ⌛️ 3rd Sunday: 🤖 LLM agent running on Mac Mini + connectivity to 🦾 OpenArm 2.0.
+(2026 Dec 13) ⌛️ 3rd Sunday: set up Mac Mini and establish connectivity to 🦾 OpenArm 2.0 + KER (debugging 2 non-responsive motors).
 
 (2026 Dec 6)  ⏳ 2nd Sunday: [setup OpenArm 2.0](https://docs.openarm.dev/setup/openarm-setup/) + [setup KER](https://docs.openarm.dev/setup/ker-setup/) for teleoperation (ongoing).
 
@@ -41,6 +41,17 @@ By using a local LLM agent to control a pair of robot arms equipped with gripper
 ---
 
 **Setting Up Home Robotics Workspace:**
+
+<div class="row">
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/llm/workspace_side.jpg" title="robotics workspace" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<div class="caption">
+    OpenArm 2.0 and KER all wired up and connected to Mac Mini; robotics workspace ready.
+</div>
+
+---
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">

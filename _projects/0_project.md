@@ -43,6 +43,17 @@ By using a local LLM agent to control a pair of robot arms equipped with gripper
 **Setting Up Home Robotics Workspace:**
 
 <div class="row">
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/llm/dimensions.jpg" title="physical dimensions" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<div class="caption">
+    How the 7DOF joints (J1–J7) in OpenArm 2.0 is kinematically replicated in the teleoperation rig.
+</div>
+
+---
+
+<div class="row">
     <div class="col-sm-6 mt-3 mt-md-0">
         {% include figure.liquid loading="eager" path="assets/img/llm/workspace_ker.jpg" title="KER" class="img-fluid rounded z-depth-1" %}
     </div>
@@ -51,18 +62,7 @@ By using a local LLM agent to control a pair of robot arms equipped with gripper
     </div>
 </div>
 <div class="caption">
-    OpenArm 2.0 and KER all wired up and connected to Mac Mini; robotics workspace ready.
-</div>
-
----
-
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/llm/dimensions.jpg" title="physical dimensions" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    How the 7DOF joints (J1–J7) in OpenArm 2.0 is kinematically replicated in the teleoperation rig.
+    OpenArm 2.0 and KER all wired up and connected to Mac Mini; robotics workspace features a dashboard for live camera feeds.
 </div>
 
 ---

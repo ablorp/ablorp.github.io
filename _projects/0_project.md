@@ -43,8 +43,11 @@ By using a local LLM agent to control a pair of robot arms equipped with gripper
 **Setting Up Home Robotics Workspace:**
 
 <div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/llm/workspace_side.jpg" title="robotics workspace" class="img-fluid rounded z-depth-1" %}
+    <div class="col-sm-6 mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/llm/workspace_ker.jpg" title="KER" class="img-fluid rounded z-depth-1" %}
+    </div>
+    <div class="col-sm-6 mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/llm/workspace_dashboard.jpg" title="dashboard" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">

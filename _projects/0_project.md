@@ -28,9 +28,9 @@ By using a local LLM agent to control a pair of robot arms equipped with gripper
 
 (2026 Dec 20) ✈️ Demo Day: 👨🏻‍💻 send instructions from Tokyo to 🤖 LLM agent running on Mac Mini in California to operate robot arms 🦾
 
-(2026 Dec 13) ⌛️ 3rd Sunday: set up Mac Mini and establish connectivity to 🦾 OpenArm 2.0 + KER (debugging 2 non-responsive motors).
+(2026 Dec 13) ⌛️ 3rd Sunday: set up Mac Mini and establish connectivity to 🦾 OpenArm 2.0 + KER.
 
-(2026 Dec 6)  ⏳ 2nd Sunday: [setup OpenArm 2.0](https://docs.openarm.dev/setup/openarm-setup/) + [setup KER](https://docs.openarm.dev/setup/ker-setup/) for teleoperation (ongoing).
+(2026 Dec 6)  ⏳ 2nd Sunday: [setup OpenArm 2.0](https://docs.openarm.dev/setup/openarm-setup/) + [setup KER](https://docs.openarm.dev/setup/ker-setup/) for teleoperation.
 
 (2026 Nov 29) 🎬 1st Sunday: unbox & set up robotics workbench in the play room.
 
@@ -49,6 +49,20 @@ By using a local LLM agent to control a pair of robot arms equipped with gripper
 </div>
 <div class="caption">
     How the 7DOF joints (J1–J7) in OpenArm 2.0 is kinematically replicated in the teleoperation rig.
+</div>
+
+---
+
+<div class="row">
+    <div class="col-sm-6 mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/llm/workspace_mujuco.jpg" title="MuJuCo for OpenArm" class="img-fluid rounded z-depth-1" %}
+    </div>
+    <div class="col-sm-6 mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/llm/safety_instructions.jpg" title="OpenArm Safety Instructions" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<div class="caption">
+    Final Week: running MuJuCo for OpenArm after safety checks (ongoing dialog with GPT-6.3 Astra to begin physical commissioning).
 </div>
 
 ---

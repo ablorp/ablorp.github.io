@@ -58,11 +58,11 @@ By using a local LLM agent to control a pair of robot arms equipped with gripper
         {% include figure.liquid loading="eager" path="assets/img/llm/workspace_mujuco.jpg" title="MuJuCo for OpenArm" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm-6 mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/llm/safety_instructions.jpg" title="OpenArm Safety Instructions" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/llm/dexterous_hand_unboxed.jpg" title="LinkerBot O6 arrived" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
-    Final Week: running MuJuCo for OpenArm after safety checks (ongoing dialog with GPT-6.3 Astra to begin physical commissioning).
+    Final Week: running MuJuCo for OpenArm after safety checks (LinkerBot O6 arrived in time for X'mas 👋🎄🎅🏻).
 </div>
 
 ---

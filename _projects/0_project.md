@@ -13,7 +13,7 @@ In other words, the local LLM runs on a Mac Mini M5 Pro (with 64GB memory) conne
 
 By using a local LLM agent to control a pair of robot arms equipped with grippers (but with the possibility of upgrading to dexterous hands in the future), I hope to demonstrate that _code-as-policy_ is a viable path to _edge intelligence_ for robotics, thus opening up more flexible modes of robotic interaction with local control while enjoying greater autonomy and robust execution at low latency (e.g., robots on Mars executing mission commands from Earth).
 
-Or one could simply send instructions, say from Tokyo, back to LLM agent in California to operate robot arms:
+For testing, one could simply send instructions, say from Tokyo back to LLM agent in California, to operate the robot arms remotely:
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">

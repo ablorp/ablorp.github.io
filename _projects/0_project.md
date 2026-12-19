@@ -44,7 +44,7 @@ For testing, one could simply send instructions, say from Tokyo back to LLM agen
 **Progress in Setting Up Home Robotics Workspace:**
 
 <div class="row">
-    <div class="col-sm mt-3 mt-md-0">
+    <div class="col-sm-12 mt-3 mt-md-0">
         {% include video.liquid path="https://www.youtube.com/embed/WpDN4SksEjo" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>

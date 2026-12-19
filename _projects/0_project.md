@@ -41,7 +41,7 @@ For testing, one could simply send instructions, say from Tokyo back to LLM agen
 
 ---
 
-**Setting Up Home Robotics Workspace:**
+**Progress in Setting Up Home Robotics Workspace:**
 
 <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">

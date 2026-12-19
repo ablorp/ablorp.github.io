@@ -54,6 +54,15 @@ Or one could simply send instructions, say from Tokyo, back to LLM agent in Cali
 
 ---
 
+<div class="row mt-3">
+    <div class="col-sm mt-3 mt-md-0">
+        {% include video.liquid path="https://youtu.be/WpDN4SksEjo" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<div class="caption">
+    Demo reel: MuJoCo 3D physics simulation of OpenArm 2.0 teleoperated in real time using KER.
+</div>
+
 <div class="row">
     <div class="col-sm-6 mt-3 mt-md-0">
         {% include figure.liquid loading="eager" path="assets/img/llm/workspace_mujuco.jpg" title="MuJuCo for OpenArm" class="img-fluid rounded z-depth-1" %}

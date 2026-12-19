@@ -31,7 +31,7 @@ For testing, one could simply send instructions, say from Tokyo back to LLM agen
 
 (2026 Dec 13) ⌛️ 3rd Sunday: set up Mac Mini and establish connectivity to 🦾 OpenArm 2.0 + KER.
 
-(2026 Dec 6)  ⏳ 2nd Sunday: [setup OpenArm 2.0](https://docs.openarm.dev/setup/openarm-setup/) + [setup KER](https://docs.openarm.dev/setup/ker-setup/) for teleoperation.
+(2026 Dec 6)  ⏳ 2nd Sunday: set up physical workspace area in a "green screen" corner.
 
 (2026 Nov 29) 🎬 1st Sunday: unbox & set up robotics workbench in the play room.
 

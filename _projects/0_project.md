@@ -90,15 +90,6 @@ For testing, one could simply send instructions, say from Tokyo back to LLM agen
 </div>
 
 <div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/llm/openarm_ker_wiring.jpg" title="wiring diagram" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    Wiring diagram for connecting OpenArm 2.0 robot and KER teleoperation rig to Mac Mini.
-</div>
-
-<div class="row">
     <div class="col-sm-6 mt-3 mt-md-0">
         {% include figure.liquid loading="eager" path="assets/img/llm/workspace_ker.jpg" title="KER" class="img-fluid rounded z-depth-1" %}
     </div>
@@ -136,7 +127,7 @@ For testing, one could simply send instructions, say from Tokyo back to LLM agen
     </div>
 </div>
 <div class="caption">
-    2nd Sunday: finding a base for the robot and setting up home robotics studio with green screen background.
+    2nd Sunday: finding a base for the robot and setting up home robotics studio with green screen background at a corner.
 </div>
 
 ---
@@ -152,14 +143,14 @@ For testing, one could simply send instructions, say from Tokyo back to LLM agen
 
 <div class="row">
     <div class="col-sm-6 mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/llm/hardware_unboxed.jpg" title="Unboxed Hardware on Display" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/llm/hardware_unboxed.jpg" title="unboxed hardware" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm-6 mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/llm/user_manual.jpg" title="OpenArm User Manual" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/llm/openarm_ker_wiring.jpg" title="wiring diagram" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
-    1st Sunday: unbox OpenArm 2.0 + KER teleoperation rig + Mac Mini, and set up robotics workbench.
+    1st Sunday: unbox OpenArm 2.0 + KER teleoperation rig + Mac Mini, and procure USB-C cables/adaptors according to wiring diagram.
 </div>
 
 ---

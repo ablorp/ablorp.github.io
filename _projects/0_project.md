@@ -105,7 +105,7 @@ For testing, one could simply send instructions, say from Tokyo back to LLM agen
     </div>
 </div>
 <div class="caption">
-    3rd Sunday: Home robotics workbench with adjustable height is now ready for experimentation (after making sure the robot base is rigid and stable).
+    3rd Sunday: Home robotics workbench with adjustable height ready for use; robot base is now rigid and stable.
 </div>
 
 ---

@@ -13,20 +13,21 @@ In other words, the local LLM runs on a Mac Mini M5 Pro (with 64GB memory) conne
 
 By using a local LLM agent to control a pair of robot arms equipped with grippers (but with the possibility of upgrading to dexterous hands in the future), I hope to demonstrate that _code-as-policy_ is a viable path to _edge intelligence_ for robotics, thus opening up more flexible modes of robotic interaction with local control while enjoying greater autonomy and robust execution at low latency (e.g., robots on Mars executing mission commands from Earth).
 
+Or one could simply send instructions, say from Tokyo, back to LLM agent in California to operate robot arms:
+
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
         {% include figure.liquid loading="eager" path="assets/img/llm/teleop.jpg" title="Local LLM for Robot" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
-<div class="caption">
-    SQS W26 Demo Day: 👨🏻‍💻 send instructions from Tokyo back to 🤖 LLM agent in California to operate robot arms 🦾
-</div>
 
 ---
 
-**Four-Sunday Project Schedule (Nov 26 2026 to Dec 20 2026):**
+**Project Schedule (Nov 26 2026 to Dec 20 2026):**
 
-(2026 Dec 20) ✈️ Demo Day: 👨🏻‍💻 send instructions from Tokyo to 🤖 LLM agent running on Mac Mini in California to operate robot arms 🦾
+(2026 Dec 20) ✈️ Demo Day!
+
+(2026 Dec 18) 🎞️ Final Friday: MuJoCo physics simulation of OpenArm controlled by KER in real time.
 
 (2026 Dec 13) ⌛️ 3rd Sunday: set up Mac Mini and establish connectivity to 🦾 OpenArm 2.0 + KER.
 
@@ -62,7 +63,7 @@ By using a local LLM agent to control a pair of robot arms equipped with gripper
     </div>
 </div>
 <div class="caption">
-    Final Week: running MuJoCo for OpenArm after safety checks (LinkerBot O6 arrived in time for X'mas 👋🎄🎅🏻).
+    Final Friday: running MuJoCo for OpenArm in real time controlled by KER teleop rig (LinkerBot O6 arrived in time for X'mas 👋🎄🎅🏻).
 </div>
 
 ---
@@ -83,6 +84,21 @@ By using a local LLM agent to control a pair of robot arms equipped with gripper
 
 <div class="row">
     <div class="col-sm-4 mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/llm/distribution_hub.jpg" title="distribution hub" class="img-fluid rounded z-depth-1" %}
+    </div>
+    <div class="col-sm-4 mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/llm/R-J7.jpg" title="J6 (right arm)" class="img-fluid rounded z-depth-1" %}
+    </div>
+    <div class="col-sm-4 mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/llm/L-J1.jpg" title="J1 (left arm)" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<div class="caption">
+    Inspect distribution hub at the back for left/right CAN bus connectors (J1, J2 and J3–J8); fixed J6 (right arm) and J1 (left arm) non-responding motors issue.
+</div>
+
+<div class="row">
+    <div class="col-sm-4 mt-3 mt-md-0">
         {% include figure.liquid loading="eager" path="assets/img/llm/corner_ready.jpg" title="green screen background" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm-4 mt-3 mt-md-0">
@@ -93,7 +109,7 @@ By using a local LLM agent to control a pair of robot arms equipped with gripper
     </div>
 </div>
 <div class="caption">
-    Home robotics workbench with adjustable height is now ready for experimentation (after making sure the robot base is rigid and stable).
+    3rd Sunday: Home robotics workbench with adjustable height is now ready for experimentation (after making sure the robot base is rigid and stable).
 </div>
 
 <div class="row">

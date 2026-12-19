@@ -43,17 +43,6 @@ Or one could simply send instructions, say from Tokyo, back to LLM agent in Cali
 
 **Setting Up Home Robotics Workspace:**
 
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/llm/dimensions.jpg" title="physical dimensions" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    How the 7DOF joints (J1–J7) in OpenArm 2.0 is kinematically replicated in the teleoperation rig.
-</div>
-
----
-
 <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">
         {% include video.liquid path="https://youtu.be/WpDN4SksEjo" class="img-fluid rounded z-depth-1" %}
@@ -72,21 +61,7 @@ Or one could simply send instructions, say from Tokyo, back to LLM agent in Cali
     </div>
 </div>
 <div class="caption">
-    Final Friday: running MuJoCo for OpenArm in real time controlled by KER teleop rig (LinkerBot O6 arrived in time for X'mas 👋🎄🎅🏻).
-</div>
-
----
-
-<div class="row">
-    <div class="col-sm-6 mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/llm/workspace_ker.jpg" title="KER" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm-6 mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/llm/workspace_dashboard.jpg" title="dashboard" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    OpenArm 2.0 and KER all wired up and connected to Mac Mini; robotics workspace features a dashboard for live camera feeds.
+    Final Friday: MuJoCo for OpenArm controlled by KER teleop rig in real time (LinkerBot O6 arrived in time for X'mas 👋🎄🎅🏻).
 </div>
 
 ---
@@ -107,6 +82,18 @@ Or one could simply send instructions, say from Tokyo, back to LLM agent in Cali
 </div>
 
 <div class="row">
+    <div class="col-sm-6 mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/llm/workspace_ker.jpg" title="KER" class="img-fluid rounded z-depth-1" %}
+    </div>
+    <div class="col-sm-6 mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/llm/workspace_dashboard.jpg" title="dashboard" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<div class="caption">
+    OpenArm 2.0 and KER all wired up and connected to Mac Mini; robotics workspace features a dashboard for live camera feeds.
+</div>
+
+<div class="row">
     <div class="col-sm-4 mt-3 mt-md-0">
         {% include figure.liquid loading="eager" path="assets/img/llm/corner_ready.jpg" title="green screen background" class="img-fluid rounded z-depth-1" %}
     </div>
@@ -121,6 +108,8 @@ Or one could simply send instructions, say from Tokyo, back to LLM agent in Cali
     3rd Sunday: Home robotics workbench with adjustable height is now ready for experimentation (after making sure the robot base is rigid and stable).
 </div>
 
+---
+
 <div class="row">
     <div class="col-sm-6 mt-3 mt-md-0">
         {% include figure.liquid loading="eager" path="assets/img/llm/corner_green.jpg" title="green screen background" class="img-fluid rounded z-depth-1" %}
@@ -134,6 +123,15 @@ Or one could simply send instructions, say from Tokyo, back to LLM agent in Cali
 </div>
 
 ---
+
+<div class="row">
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/llm/dimensions.jpg" title="physical dimensions" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<div class="caption">
+    How the 7DOF joints (J1–J7) in OpenArm 2.0 is kinematically replicated in the teleoperation rig.
+</div>
 
 <div class="row">
     <div class="col-sm-6 mt-3 mt-md-0">

@@ -61,7 +61,7 @@ For testing, one could simply send instructions, say from Tokyo back to LLM agen
     </div>
 </div>
 <div class="caption">
-    Final Friday: MuJoCo for OpenArm controlled by KER teleop rig in real time (LinkerBot O6 arrived in time for X'mas 👋🎄🎅🏻).
+    Final Friday: MuJoCo for OpenArm controlled by KER teleop rig in real time (LinkerBot O6 arrived just in time for X'mas 👋🎄🎅🏻).
 </div>
 
 ---
@@ -78,7 +78,7 @@ For testing, one could simply send instructions, say from Tokyo back to LLM agen
     </div>
 </div>
 <div class="caption">
-    Open distribution hub to inspect CAN bus connectors; fixed J6 (right arm) and J1 (left arm) non-responding motors issue.
+    Open back distribution hub to inspect CAN bus connectors; fixed J6 (right arm) and J1 (left arm) non-responding motors issue.
 </div>
 
 <div class="row">
@@ -105,7 +105,7 @@ For testing, one could simply send instructions, say from Tokyo back to LLM agen
     </div>
 </div>
 <div class="caption">
-    3rd Sunday: Home robotics workbench with adjustable height ready for use; robot base is now rigid and stable.
+    3rd Sunday: Home robotics workbench with adjustable height ready for use; robot base is now rigid and stable ([lab setup guide](https://www.trossenrobotics.com/post/robot-learning-lab-physical-requirements-guide)).
 </div>
 
 ---

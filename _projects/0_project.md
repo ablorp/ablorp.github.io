@@ -107,7 +107,7 @@ For testing, one could simply send instructions, say from Tokyo back to LLM agen
     </div>
 </div>
 <div class="caption">
-    3rd Sunday: Home robotics workbench with adjustable height ready for use; robot base is now rigid and stable ([lab setup guide](https://www.trossenrobotics.com/post/robot-learning-lab-physical-requirements-guide)).
+    3rd Sunday: Home robotics workbench with adjustable height ready for use; robot base is now rigid and stable (<a href="https://www.trossenrobotics.com/post/robot-learning-lab-physical-requirements-guide">lab setup guide</a>).
 </div>
 
 ---

@@ -45,7 +45,7 @@ Or one could simply send instructions, say from Tokyo, back to LLM agent in Cali
 
 <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">
-        {% include video.liquid path="https://youtu.be/WpDN4SksEjo" class="img-fluid rounded z-depth-1" %}
+        {% include video.liquid path="https://youtu.be/embed/WpDN4SksEjo" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
@@ -78,7 +78,7 @@ Or one could simply send instructions, say from Tokyo, back to LLM agent in Cali
     </div>
 </div>
 <div class="caption">
-    Inspect distribution hub at the back for left/right CAN bus connectors (J1, J2 and J3–J8); fixed J6 (right arm) and J1 (left arm) non-responding motors issue.
+    Open distribution hub to inspect CAN bus connectors; fixed J6 (right arm) and J1 (left arm) non-responding motors issue.
 </div>
 
 <div class="row">

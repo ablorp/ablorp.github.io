@@ -44,12 +44,19 @@ For testing, one could simply send instructions, say from Tokyo back to LLM agen
 **Progress in Setting Up Home Robotics Workspace:**
 
 <div class="row">
-    <div class="col-sm-12 mt-3 mt-md-0">
-        {% include video.liquid path="https://www.youtube.com/embed/WpDN4SksEjo" class="img-fluid rounded z-depth-1" %}
-    </div>
+  <div class="col-12 mt-3 mt-md-0">
+    <iframe
+      src="https://www.youtube.com/embed/WpDN4SksEjo"
+      title="demo reel"
+      class="rounded z-depth-1"
+      style="display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; margin-inline: auto;"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen>
+    </iframe>
+  </div>
 </div>
-<div class="caption">
-    MuJoCo 3D physics simulation of OpenArm 2.0 teleoperated in real time using KER.
+<div class="caption" style="text-align: center;">
+  MuJoCo 3D physics simulation of OpenArm 2.0 teleoperated in real time using KER.
 </div>
 
 <div class="row">

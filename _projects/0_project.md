@@ -43,7 +43,7 @@ For testing, one could simply send instructions, say from Tokyo back to LLM agen
 
 **Progress in Setting Up Home Robotics Workspace:**
 
-<div class="row mt-3">
+<div class="row">
     <div class="col-12">
         <div class="ratio ratio-16x9 rounded z-depth-1 overflow-hidden">
             {% include video.liquid path="https://www.youtube.com/embed/WpDN4SksEjo" %}

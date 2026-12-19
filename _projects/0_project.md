@@ -62,7 +62,7 @@ By using a local LLM agent to control a pair of robot arms equipped with gripper
     </div>
 </div>
 <div class="caption">
-    Final Week: running MuJuCo for OpenArm after safety checks (LinkerBot O6 arrived in time for X'mas 👋🎄🎅🏻).
+    Final Week: running MuJoCo for OpenArm after safety checks (LinkerBot O6 arrived in time for X'mas 👋🎄🎅🏻).
 </div>
 
 ---

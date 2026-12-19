@@ -71,7 +71,7 @@ Or one could simply send instructions, say from Tokyo, back to LLM agent in Cali
         {% include figure.liquid loading="eager" path="assets/img/llm/distribution_hub.jpg" title="distribution hub" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/llm/R-J7.jpg" title="J6 (right arm)" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/llm/R-J6.jpg" title="J6 (right arm)" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm-4 mt-3 mt-md-0">
         {% include figure.liquid loading="eager" path="assets/img/llm/L-J1.jpg" title="J1 (left arm)" class="img-fluid rounded z-depth-1" %}

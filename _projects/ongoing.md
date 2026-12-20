@@ -1,186 +1,270 @@
 ---
 layout: page
-title: 🪱 training 🔍 👀
-description: Lookie here... already in motion
-img: assets/img/ow/worm_crawling.gif
-importance: 0
-category: work-in-progress
+title: 🤖 llm for robot
+description: can local LLM agent do robotics?
+img: assets/img/llm/openarm.gif
+importance: 1
+category: side quests (2023–present)
 ---
 
-Inducing thermotactic behavior in a digitally simulated _C. elegans_, equipped with thermosensory transducers for an artificially designed aquarium with pre-programmed temperature gradients, is my _second_ most ambitious project (that first one had failed). It is built on top of [OpenWorm](https://openworm.org/), a computational model of a microscopic roundworm called _Caenorhabditis elegans_ which has less than 1,000 cells and only 302 neurons. Available since 2011, I became curious why in the past 15 years no one has produced a digital _C. elegans_ that crawls towards food the way a real animal does? Thermotaxis may be a better starting point, I thought.
+I plan to evaluate the use of a local LLM agent for robotic tasks by constructing an **LLM robotic stack** that runs a dual-arm deployed system, where the robotic arms connect through an API, and the local agent runs against them continuously to decompose goals into subtasks that feed into action models that ultimately control the robot arms.
 
-My project uses a bottom-up approach to observe how worm behaviors emerge from a simulation of empirical data derived from scientific experiments. These data has been incorporated into software models. Underlying tools such as [Sibernetic](https://github.com/openworm/sibernetic) and [c302](https://github.com/openworm/c302) are open-source simulation platforms that run these different models. A unified [Docker simulation stack](https://openworm.org/downloads.html#docker) brings all these packages together to run on your local _x86_64_ machine. But our newest Macs run on Apple M5 chips. So, I must first find a way to have all these software packages properly configured for the _arm64_ CPU.
+In other words, the local LLM runs on a Mac Mini M5 Pro (with 64GB memory) connected to OpenArm 2.0, which executes a variety of robotic tasks in a controlled setting. These tasks can be machine learned using a kinematic equivalent teleoperation rig.
 
-The following sections show: (i) project planning and progression in reverse chronological order, (ii) acknowledgement of help received from both AI and human, (iii) edit-debug cycle for software configuration, (iv) toolchain mapping, and finally (v) the most recent draft of my project proposal.
+By using a local LLM agent to control a pair of robot arms equipped with grippers (but with the possibility of upgrading to dexterous hands in the future), I hope to demonstrate that _code-as-policy_ is a viable path to _edge intelligence_ for robotics, thus opening up more flexible modes of robotic interaction with local control while enjoying greater autonomy and robust execution at low latency (e.g., robots on Mars executing mission commands from Earth).
+
+For testing, one could simply send instructions, say from Tokyo back to LLM agent in California, to operate the robot arms:
+
+<div class="row">
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/llm/teleop.jpg" title="Local LLM for Robot" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
 
 ---
 
-**_P.S._** The biggest challenge for me as a senior, of course, is juggling Proof School and Watney and iGEM @ BioCurios Lab, making time for bouldering at Dogpatch or Hyperion while not forgetting my student ambassador role for Cal's pre-college program, and squeezing out time for my 🪱 project in between submitting applications to colleges and to _[The Academy](https://theacademysf.com/)_, whose yearlong program to me is fall/spring terms topped off with a summer co-op at a local VC firm:
+**Project Schedule (Nov 26 2026 to Dec 20 2026):**
+
+(2026 Dec 20) ✈️ Demo Day!
+
+(2026 Dec 18) 🎞️ Final Friday: MuJoCo physics simulation of OpenArm controlled by KER in real time.
+
+(2026 Dec 13) ⌛️ 3rd Sunday: set up Mac Mini and establish connectivity to 🦾 OpenArm 2.0 + KER.
+
+(2026 Dec 6)  ⏳ 2nd Sunday: set up physical workspace area in a "green screen" corner.
+
+(2026 Nov 29) 🎬 1st Sunday: unbox & set up robotics workbench in the play room.
+
+(2026 Nov 28) 📦 Day 2: introduce "LLM for robot" project.
+
+(2026 Nov 26) 🦃 Day 0: join "SideQuest Sundays" Discord channel & introduce self.
+
+---
+
+**Progress in Setting Up Home Robotics Workspace:**
+
+<div class="row">
+  <div class="col-12 mt-3 mt-md-0">
+    <iframe
+      src="https://www.youtube.com/embed/WpDN4SksEjo"
+      title="demo reel"
+      class="rounded z-depth-1"
+      style="display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; margin-inline: auto;"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen>
+    </iframe>
+  </div>
+</div>
+<div class="caption" style="text-align: center;">
+  MuJoCo 3D physics simulation of OpenArm 2.0 teleoperated in real time using KER.
+</div>
 
 <div class="row">
     <div class="col-sm-6 mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/2027_fall.jpg" title="Fall '27" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/llm/workspace_mujuco.jpg" title="MuJuCo for OpenArm" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm-6 mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/2028_spring.jpg" title="Spring '28" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/llm/dexterous_hand_unboxed.jpg" title="LinkerBot O6 arrived" class="img-fluid rounded z-depth-1" %}
     </div>
+</div>
+<div class="caption">
+    Final Friday: MuJoCo for OpenArm controlled by KER teleop rig in real time (LinkerBot O6 arrived just in time for X'mas 👋🎄🎅🏻).
 </div>
 
 ---
 
-**🪱 Project Planning and Progression (Aug 2026 to May 2027):**
-
-(2027 Jul 18–22) 🪱 [#WORM27](https://genetics-gsa.org/worm-2027/): 26th International Worm Meeting, Kobe, Japan.
-
-(2027 May 8–14) 🏆 [ISEF 2027](https://www.societyforscience.org/isef/): Computational Neuroscience (NEU) subcategory, Los Angeles, California.
-
-(2027 Apr \_\_) 🥇 [CSEF 2027](http://sciencefair.space/): Zoology category, USC, Los Angeles, California.
-
-(2027 Mar 7) 🍀 [GGSF 2027](https://ggstemfair.org/): Biological Sciences category, judging and ceremony.
-
-(2027 Feb 28) 🤞 Randall Museum in San Francisco: project drop-off for GGSF.
-
-(2027 Feb 1–21) ⏳ Prepare final project presentation and poster for GGSF & CSEF.
-
-(2027 Jan 11–15) 🛫 High school trip to NYC.
-
-(2027 Jan 1–9) 🪱 Worm session 4: visual confirmation of thermotactic behaviors?
-
-(2026 Dec 25–31) 🎄 Worm session 3: monitoring of AFD-AIY connectivity.
-
-(2026 Dec 22) 🎊 Masason Annual Activity Report Session 2026 and End of the Year Party in Tokyo.
-
-(2026 Dec 17–20) 🎄 Worm session 2: develop and test transducers for AFD.
-
-(2026 Nov 22–29) 🦃 Worm session 1: aquarium temperature gradient design.
-
-(2026 Nov 11–17) 🗼 iGEM Grand Jamboree in Paris: finalize research design and implementation schedule.
-
-(2026 Nov 5) ⌛️ [STS 2027](https://www.societyforscience.org/regeneron-sts/) past submission by 5pm; revised target date: Feb 28, 2027.
-
-(2026 Nov 5) 🍀 Looking for _C. elegans_ already in motion? 🪱 🔍 👀 [Founding Class Fellowship](https://theacademysf.com/program) submitted around 8pm.
-
-(2026 Nov 4) 🪱 movement: 5 secs of crawling <=> 14167 secs (~4hrs) of compute on MacBook Pro (M5 Max + 128 GB).
-
-(2026 Nov 3) 🧙🏻‍♂️ [Dockerfile](https://adamcheong.com/assets/html/Dockerfile.txt) ready for use: image ("openworm/openworm") and container ("openworm_0.9.8").
-
-(2026 Nov 2) 🧙🏻‍♂️ Remove warning message for non-existent MVL24 (in [3rd muscle quadrant](https://adamcheong.com/assets/img/ow/worm_muscles.jpg)).
-
-(2026 Nov 1) 🤖 Dynamic linking of PoCL kernel 'hashParticles' resolved: environ passed to clang subprocess on aarch64.
-
-(2026 Oct 30) 🤖 Reconfigure makefile to build [Sibernetic](https://github.com/openworm/sibernetic) using clang++ and [OpenCL 1.2](https://support.apple.com/en-us/101525).
-
-(2026 Oct 29) 🤖 Priorotize Ubuntu system tools over Nix tools (to resolve environment path errors).
-
-(2026 Oct 28) 🤖 Remove AMD OpenCL drivers [AMD-APP-SDK 3.0](https://github.com/arturxz/AMD-APP-SDK-v3.0) (for x86_64).
-
-(2026 Oct 28) 🤖 Install [PoCL](https://portablecl.org/) development packages and runtime for arm64 (e.g., [LLVM](https://llvm.org/) and [Clang](https://clang.llvm.org/)).
-
-(2026 Oct 28) 🤖 Install [NEURON simulator version 9.0.2](https://www.neuronsimulator.org/en/9.0.2/) (default 8.2.6) for compatibility.
-
-(2026 Oct 28) 🤖 Edit Dockerfile to replace "ubuntu:24.04" (for x86_64) with "arm64v8/ubuntu:24.04" (for aarch64).
-
-(2026 Oct 28) 🧙🏻‍♂️ Configure openworm to run on Apple arm64 CPU (instead of [Rosetta emulation of AMD64](https://ddev.com/blog/amd64-with-rosetta-on-macos/) by default).
-
-(2026 Sep 20) 🪱 Research design: temperature gradient in aquarium, transducers for AFD, monitoring of AFD-AIY link.
-
-(2026 Sep 14) 📝 Revise research plan after review of literature.
-
-(2026 Sep 1) 📝 Project proposal ready for review by Dr. Yetman.
-
-(2026 Aug 28) 🧠 Revisit biomechanical simulations from a neuroscience perspective.
-
----
-
-🙇🏻‍♂️ **Acknowledgement:** This project would not be possible without the additional computing resources from my dad, a computer scientist 🧙🏻‍♂️ who wishes to acknowledge OpenAI's 🤖 assistance in persuading OpenWorm 🪱 to play nice with our new Macs.
-
----
-
-🤖 **AI-Assisted [Edit-Debug Cycle](https://github.com/openworm/OpenWorm/blob/master/README.md#quickstart):**
+<div class="row">
+    <div class="col-sm-4 mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/llm/distribution_hub.jpg" title="distribution hub" class="img-fluid rounded z-depth-1" %}
+    </div>
+    <div class="col-sm-4 mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/llm/R-J6.jpg" title="J6 (right arm)" class="img-fluid rounded z-depth-1" %}
+    </div>
+    <div class="col-sm-4 mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/llm/L-J1.jpg" title="J1 (left arm)" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<div class="caption">
+    Open back distribution hub to inspect CAN bus connectors; fixed J6 (right arm) and J1 (left arm) non-responding motors issue.
+</div>
 
 <div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/ow/a.jpg" title="slide a" class="img-fluid rounded z-depth-1" %}
+    <div class="col-sm-6 mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/llm/workspace_ker.jpg" title="KER" class="img-fluid rounded z-depth-1" %}
     </div>
+    <div class="col-sm-6 mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/llm/workspace_dashboard.jpg" title="dashboard" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<div class="caption">
+    OpenArm 2.0 and KER all wired up and connected to Mac Mini; robotics workspace features a dashboard for live camera feeds.
+</div>
+
+<div class="row">
+    <div class="col-sm-4 mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/llm/corner_ready.jpg" title="green screen background" class="img-fluid rounded z-depth-1" %}
+    </div>
+    <div class="col-sm-4 mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/llm/base_stable.jpg" title="foam board panels" class="img-fluid rounded z-depth-1" %}
+    </div>
+    <div class="col-sm-4 mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/llm/base_wobbly.jpg" title="foam board panels" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<div class="caption">
+    3rd Sunday: Home robotics workbench with adjustable height ready for use; robot base is now rigid and stable (<a href="https://www.trossenrobotics.com/post/robot-learning-lab-physical-requirements-guide">lab setup guide</a>).
 </div>
 
 ---
 
-🧙🏻‍♂️ **Human-Assisted Toolchain Mapping:**
-
 <div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/ow/b.jpg" title="slide b" class="img-fluid rounded z-depth-1" %}
+    <div class="col-sm-6 mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/llm/corner_green.jpg" title="green screen background" class="img-fluid rounded z-depth-1" %}
     </div>
+    <div class="col-sm-6 mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/llm/corner_white.jpg" title="foam board panels" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<div class="caption">
+    2nd Sunday: finding a base for the robot and setting up home robotics studio with green screen background at a corner.
 </div>
 
 ---
 
-📝 **Project Proposal:**
+<div class="row">
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/llm/dimensions.jpg" title="physical dimensions" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<div class="caption">
+    How the 7DOF joints (J1–J7) in OpenArm 2.0 is kinematically replicated in the teleoperation rig.
+</div>
+
+<div class="row">
+    <div class="col-sm-6 mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/llm/hardware_unboxed.jpg" title="unboxed hardware" class="img-fluid rounded z-depth-1" %}
+    </div>
+    <div class="col-sm-6 mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/llm/openarm_ker_wiring.jpg" title="wiring diagram" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<div class="caption">
+    1st Sunday: unbox OpenArm 2.0 + KER teleoperation rig + Mac Mini, and procure USB-C cables/adaptors according to wiring diagram.
+</div>
+
+---
+
+<div class="row">
+    <div class="col-sm-6 mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/llm/hardware_1.jpg" title="OpenArm 2.0 + KER in Boxes" class="img-fluid rounded z-depth-1" %}
+    </div>
+    <div class="col-sm-6 mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/llm/hardware_0.jpg" title="Inside OpenArm 2.0 + KER" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<div class="caption">
+    Nov 28 Starting Point: OpenArm 2.0 + KER teleoperation rig + Mac Mini (all sitting in boxes 📦 )
+</div>
+
+---
+
+**Research Background:**
+
+Robot learning today requires collecting large datasets to train an end-to-end model, such as a VLA (Vision-Language-Model) or WAM (World Action Model) model, and then mapping camera frames and instructions directly to motor commands. While the results are impressive, action models suffer from 3 major shortcomings:
+
+1. relies upon huge amounts of robot data; or
+2. huge amounts of compute; and
+3. not easily generalizable across different robot embodiments or environments.
+
+Therefore, the current approach with action models makes it difficult to adapt an existing model to a new task, a new robot, a new workspace, or a new planet.
+
+However, large language models (LLMs) are already capable of tool use, reasoning, and writing programs. So these capabilities can be readily transferred into robotics. How? By using a local LLM agent to control robots, starting with a pair of robot arms, initially with grippers, but later enhanced with dexterous hands. The agent decomposes goals into subtasks, completes each one by viewing camera feeds, writing control code, and calling models like VLAs or WAMs:
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/ow/1.jpg" title="slide 1" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/llm/am_vs_llm.jpg" title="Demo of Local LLM Agent for Robotic Tasks" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+
+Finally, the agent generates a program that one can run and iterate on by talking to the agent. My contribution here is twofold: (1) construct an LLM robotic stack that can execute common robotic tasks; and (2) evaluate remote interaction with the robot arms via local LLM agent to control tasks execution with greater robustness over long distances at low latency.
+
+---
+
+**Prior Experience:**
+
+This is my first attempt at connecting large language models with robotics, starting with a pair of robot arms in a controlled testbed setting. I have prior experience using LLMs such as Claude and Codex, but without API connection to robots. I also have extensive practical hands-on experience with robot arms and grippers (since 9th grade).
+
+For the past 3 years, I have been a robotics intern at Watney Robotics, a venture-backed startup in San Francisco which develops autonomous robots for data centers. I build server rack peripherals and prototype wire harness using CAD tools; assemble robot arms and controllers for teleoperation; as well as train machine learning models, among other things.
+
+This research project is exciting for me because I can study how LLMs and robotics work together programmatically.
+
+---
+
+**Project Proposal:**
+
+<div class="row">
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/llm/1.jpg" title="slide 1" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/ow/2.jpg" title="slide 2" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/llm/2.jpg" title="slide 2" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/ow/3.jpg" title="slide 3" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/llm/3.jpg" title="slide 3" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/ow/4.jpg" title="slide 4" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/llm/4.jpg" title="slide 4" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/ow/5.jpg" title="slide 5" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/llm/5.jpg" title="slide 5" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/ow/6.jpg" title="slide 6" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/llm/6.jpg" title="slide 6" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/ow/7.jpg" title="slide 7" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/llm/7.jpg" title="slide 7" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/ow/8.jpg" title="slide 8" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/llm/8.jpg" title="slide 8" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/ow/9.jpg" title="slide 9" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/llm/dexterous_hands.jpg" title="dexterous hands" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/ow/10.jpg" title="slide 10" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/llm/9.jpg" title="slide 9" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/ow/11.jpg" title="slide 11" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/llm/10.jpg" title="slide 10" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/ow/12.jpg" title="slide 12" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/llm/11.jpg" title="slide 11" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/ow/z.jpg" title="slide z" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/llm/12.jpg" title="slide 12" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 

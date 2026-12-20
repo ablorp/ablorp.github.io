@@ -137,7 +137,7 @@ For testing, one could simply send instructions, say from Tokyo back to LLM agen
     </div>
 </div>
 <div class="caption">
-    How the 7DOF joints (J1–J7) in OpenArm 2.0 is kinematically replicated in the teleoperation rig.
+    How the 7DOF joints (J1–J7) in OpenArm is kinematically replicated in the teleoperation rig.
 </div>
 
 <div class="row">

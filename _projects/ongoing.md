@@ -145,7 +145,7 @@ For testing, one could simply send instructions, say from Tokyo back to LLM agen
         {% include figure.liquid loading="eager" path="assets/img/llm/hardware_unboxed.jpg" title="unboxed hardware" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm-6 mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/llm/openarm_ker_wiring.jpg" title="wiring diagram" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/llm/wiring_diagram.png" title="wiring diagram" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">

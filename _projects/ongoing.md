@@ -29,11 +29,11 @@ For testing, one could simply send instructions, say from Tokyo back to LLM agen
 
 (2026 Dec 18) 🎞️ Final Friday: MuJoCo physics simulation of OpenArm controlled by KER in real time.
 
-(2026 Dec 13) ⌛️ 3rd Sunday: set up Mac Mini and establish connectivity to 🦾 OpenArm 2.0 + KER.
+(2026 Dec 13) ⌛️ 3rd Sunday: set up Mac Mini and establish connectivity to 🦾 OpenArm + KER.
 
 (2026 Dec 6)  ⏳ 2nd Sunday: set up physical workspace area in a "green screen" corner.
 
-(2026 Nov 29) 🎬 1st Sunday: unbox & set up robotics workbench in the play room.
+(2026 Nov 29) 🎬 1st Sunday: unbox hardware & prepare cables/adaptors for wiring.
 
 (2026 Nov 28) 📦 Day 2: introduce "LLM for robot" project.
 
@@ -149,17 +149,17 @@ For testing, one could simply send instructions, say from Tokyo back to LLM agen
     </div>
 </div>
 <div class="caption">
-    1st Sunday: unbox OpenArm 2.0 + KER teleoperation rig + Mac Mini, and procure USB-C cables/adaptors according to wiring diagram.
+    1st Sunday: unbox OpenArm 2.0 + KER teleoperation rig + Mac Mini, and prepare USB-C cables/adaptors for wiring.
 </div>
 
 ---
 
 <div class="row">
     <div class="col-sm-6 mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/llm/hardware_1.jpg" title="OpenArm 2.0 + KER in Boxes" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/llm/hardware_1.jpg" title="OpenArm + KER in Boxes" class="img-fluid rounded z-depth-1" %}
     </div>
     <div class="col-sm-6 mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/llm/hardware_0.jpg" title="Inside OpenArm 2.0 + KER" class="img-fluid rounded z-depth-1" %}
+        {% include figure.liquid loading="eager" path="assets/img/llm/hardware_0.jpg" title="Inside OpenArm + KER" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">

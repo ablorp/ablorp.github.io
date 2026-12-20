@@ -87,9 +87,9 @@ ninja.data = [{
           description: "accruing experience test driving my brother&#39;s creation from a young age",
           section: "Projects",handler: () => {
               window.location.href = "/projects/9_project/";
-            },},{id: "projects-training",
-          title: '🪱 training 🔍 👀',
-          description: "Lookie here... already in motion",
+            },},{id: "projects-llm-for-robot",
+          title: '🤖 llm for robot',
+          description: "can local LLM agent do robotics?",
           section: "Projects",handler: () => {
               window.location.href = "/projects/ongoing/";
             },},{

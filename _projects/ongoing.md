@@ -1,10 +1,10 @@
 ---
 layout: page
-title: 🤖 llm for robot
+title: 🤖 llm for robot 🦾
 description: can local LLM agent do robotics?
 img: assets/img/llm/openarm.gif
-importance: 1
-category: side quests (2023–present)
+importance: 0
+category: work-in-progress
 ---
 
 I plan to evaluate the use of a local LLM agent for robotic tasks by constructing an **LLM robotic stack** that runs a dual-arm deployed system, where the robotic arms connect through an API, and the local agent runs against them continuously to decompose goals into subtasks that feed into action models that ultimately control the robot arms.

@@ -56,7 +56,7 @@ For testing, one could simply send instructions, say from Tokyo back to LLM agen
   </div>
 </div>
 <div class="caption" style="text-align: center;">
-  MuJoCo 3D physics simulation of OpenArm 2.0 teleoperated in real time using KER.
+  MuJoCo 3D physics simulation of OpenArm teleoperated in real time using KER.
 </div>
 
 <div class="row">
@@ -97,7 +97,7 @@ For testing, one could simply send instructions, say from Tokyo back to LLM agen
     </div>
 </div>
 <div class="caption">
-    OpenArm 2.0 and KER all wired up and connected to Mac Mini; robotics workspace features a dashboard for live camera feeds.
+    OpenArm and KER all wired up and connected to Mac Mini; robotics workspace features a dashboard for live camera feeds.
 </div>
 
 <div class="row">
@@ -149,7 +149,7 @@ For testing, one could simply send instructions, say from Tokyo back to LLM agen
     </div>
 </div>
 <div class="caption">
-    1st Sunday: unbox OpenArm 2.0 + KER teleoperation rig + Mac Mini, and prepare USB-C cables/adaptors for wiring.
+    1st Sunday: unbox OpenArm + KER teleoperation rig + Mac Mini, and prepare USB-C cables/adaptors for wiring.
 </div>
 
 ---

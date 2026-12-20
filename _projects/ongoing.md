@@ -1,6 +1,6 @@
 ---
 layout: page
-title: 🤖 llm for robot 🦾
+title: 🤖 llm robotic stack 🦾
 description: can local LLM agent do robotics?
 img: assets/img/llm/openarm.gif
 importance: 0

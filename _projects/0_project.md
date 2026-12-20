@@ -33,7 +33,7 @@ For testing, one could simply send instructions, say from Tokyo back to LLM agen
 
 (2026 Dec 6)  ⏳ 2nd Sunday: set up physical workspace area in a "green screen" corner.
 
-(2026 Nov 29) 🎬 1st Sunday: unbox hardware & prepare cables/adaptors for wiring.
+(2026 Nov 29) 🎬 1st Sunday: unbox hardware & prepare extension cables/adaptors for wiring.
 
 (2026 Nov 28) 📦 Day 2: introduce "LLM for robot" project.
 
@@ -149,7 +149,7 @@ For testing, one could simply send instructions, say from Tokyo back to LLM agen
     </div>
 </div>
 <div class="caption">
-    1st Sunday: unbox OpenArm + KER teleoperation rig + Mac Mini, and prepare USB-C cables/adaptors for wiring.
+    1st Sunday: unbox OpenArm + KER teleoperation rig + Mac Mini, and prepare USB-C extension cables/adaptors for wiring.
 </div>
 
 ---

@@ -41,7 +41,7 @@ For testing, one could simply send instructions, say from Tokyo back to LLM agen
 
 ---
 
-**Progress in Setting Up Home Robotics Workspace:**
+**Setting Up Home Robotics Workspace:**
 
 <div class="row">
   <div class="col-12 mt-3 mt-md-0">
@@ -74,6 +74,15 @@ For testing, one could simply send instructions, say from Tokyo back to LLM agen
 ---
 
 <div class="row">
+    <div class="col-sm mt-3 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/llm/dimensions.jpg" title="physical dimensions" class="img-fluid rounded z-depth-1" %}
+    </div>
+</div>
+<div class="caption">
+    How the 7DOF joints (J1–J7) in OpenArm is kinematically replicated in the teleoperation rig.
+</div>
+
+<div class="row">
     <div class="col-sm-4 mt-3 mt-md-0">
         {% include figure.liquid loading="eager" path="assets/img/llm/distribution_hub.jpg" title="distribution hub" class="img-fluid rounded z-depth-1" %}
     </div>
@@ -100,45 +109,7 @@ For testing, one could simply send instructions, say from Tokyo back to LLM agen
     OpenArm and KER all wired up and connected to Mac Mini; robotics workspace features a dashboard for live camera feeds.
 </div>
 
-<div class="row">
-    <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/llm/corner_ready.jpg" title="green screen background" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/llm/base_stable.jpg" title="foam board panels" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm-4 mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/llm/base_wobbly.jpg" title="foam board panels" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    3rd Sunday: Home robotics workbench with adjustable height ready for use; robot base is now rigid and stable (<a href="https://www.trossenrobotics.com/post/robot-learning-lab-physical-requirements-guide">lab setup guide</a>).
-</div>
-
 ---
-
-<div class="row">
-    <div class="col-sm-6 mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/llm/corner_green.jpg" title="green screen background" class="img-fluid rounded z-depth-1" %}
-    </div>
-    <div class="col-sm-6 mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/llm/corner_white.jpg" title="foam board panels" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    2nd Sunday: finding a base for the robot and setting up home robotics studio with green screen background at a corner.
-</div>
-
----
-
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/llm/dimensions.jpg" title="physical dimensions" class="img-fluid rounded z-depth-1" %}
-    </div>
-</div>
-<div class="caption">
-    How the 7DOF joints (J1–J7) in OpenArm is kinematically replicated in the teleoperation rig.
-</div>
 
 <div class="row">
     <div class="col-sm-6 mt-3 mt-md-0">
